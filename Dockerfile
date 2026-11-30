@@ -39,7 +39,7 @@ RUN --mount=type=cache,id=pnpm-store,target=/pnpm/store \
     && pnpm install --frozen-lockfile --prod --ignore-scripts --os linux --cpu "$cpu" --libc glibc
 
 # Node.js and glibc only: no shell, no package manager, uid 65532.
-FROM gcr.io/distroless/nodejs24-debian13:nonroot@sha256:39b0407357c9fadf1a9708d22088f02de21f0e1e8a688474eea2d8701e7d5693 AS runtime
+FROM gcr.io/distroless/nodejs24-debian13:nonroot@sha256:675c532423b908f9e56f9d60a4e62309b63cd2a3175acb90a46b96f7ee68e121 AS runtime
 # The metrics port listens inside the Docker network only: it is never
 # published (compose.yaml) nor routed by the proxy.
 ENV NODE_ENV=production \
