@@ -99,7 +99,7 @@ services:
   # development only: Grafana lets anonymous visitors in as admins, and data
   # lives in the container, gone when it is removed.
   otel-lgtm:
-    image: grafana/otel-lgtm:0.41.0@sha256:2e3290657f2f2a256c7a9175f097424a3ac5b54840741ace433e108e109348b6
+    image: grafana/otel-lgtm:0.41.2@sha256:79dbbe04d810bfe93fd0310610a1643ba4ed420e7432143a810e71e9cba2541e
     profiles: [observability]
     ports:
       - 127.0.0.1:${GRAFANA_PORT:-3001}:3000
